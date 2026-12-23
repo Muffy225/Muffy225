@@ -1,34 +1,58 @@
 # Vasishta Nair
 
-**Electronics & Communication Engineering · Hardware · Computing · Applied AI**
+### Electronics & Communication Engineering | Hardware · Systems · Intelligent Machines
 
-I’m an engineering student interested in building systems that connect the physical and digital worlds. My interests span electronics, intelligent systems, software infrastructure, and the mathematics behind engineering.
+I’m interested in how computation becomes physical: how logic turns into silicon, how firmware brings hardware to life, and how intelligent systems interact with the real world.
 
-## Interests
-
-- **Electronics & Hardware** — Embedded systems, digital design, VLSI, computer architecture
-- **AI & Robotics** — Local LLMs, AI agents, robotics, hardware simulation
-- **Systems & Computing** — Linux, operating systems, systems programming, high-performance computing
-- **Software Engineering** — Python, C/C++, backend development, developer tooling
-- **Applied Mathematics** — Computational methods, mathematical modelling, quantitative finance
-
-## Tools & Technologies
-
-**Working with:** Python, C/C++, Git, Linux, PowerShell
-
-**Exploring:** Verilog/SystemVerilog, MATLAB/Octave, ROS 2, CUDA, local inference and agent frameworks
-
-## Current Focus
-
-- Experimenting with locally hosted models and agentic development workflows
-- Building foundations in embedded systems and digital hardware
-- Exploring the intersection of AI, robotics, and engineering simulation
-- Improving systems programming and computational skills
-
-## Approach
-
-> Understand the system. Engineer the solution. Build something that matters.
+My focus is hardware-first engineering, with software and applied mathematics as the tools to design, model, and build better systems.
 
 ---
 
-*Curiosity-driven engineering · Independent learning · Continuous experimentation*
+## Areas of Interest
+
+| Domain | Exploring |
+|:--|:--|
+| **Digital Hardware** | Digital logic, RTL design, FPGA workflows, VLSI, computer architecture |
+| **Embedded Systems** | Microcontrollers, firmware, hardware–software integration, low-level programming |
+| **Compute & Systems** | Processor architecture, Linux, operating systems, systems programming, HPC |
+| **AI & Robotics** | Edge AI, local inference, AI agents, robotics, simulation |
+| **Engineering Tools** | Hardware modelling, computational methods, automation, developer tooling |
+
+## Toolkit
+
+**Languages**  
+Python · C · C++ · JavaScript
+
+**Systems & Development**  
+Linux · Git · PowerShell · Ollama · OpenCode
+
+**Currently exploring**  
+Verilog · SystemVerilog · MATLAB / Octave · ROS 2 · CUDA
+
+## On the Bench
+
+- Learning the foundations of digital design, RTL, and VLSI.
+- Experimenting with local AI models and tool-using development agents.
+- Exploring embedded computing, robotics, and hardware simulation.
+- Building stronger foundations in systems programming and computer architecture.
+
+## Engineering Perspective
+
+```text
+      THEORY
+        |
+        v
+  MODEL & SIMULATE
+        |
+        v
+  DESIGN THE SYSTEM
+        |
+        v
+  BUILD  ->  TEST  ->  REFINE
+```
+
+I value understanding what happens beneath the abstraction: the signals, constraints, architecture, and trade-offs that make a system work.
+
+---
+
+**Hardware curious. Systems minded. Always building.**
